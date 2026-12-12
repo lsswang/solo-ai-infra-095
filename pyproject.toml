@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "electrolysis-anode-guard"
+version = "0.1.0"
+description = "Anomaly-atomic mixed-precision training engine and cell cut-off dispatch centre for aluminium electrolysis anode-effect early warning"
+requires-python = ">=3.10"
+dependencies = ["torch>=2.0"]
+
+[tool.setuptools]
+packages = ["electrolysis"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
